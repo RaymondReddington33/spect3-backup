@@ -1,0 +1,20 @@
+SUSPICIOUS ARCHIVE FILE
+
+This file contains:
+- Compressed data
+- Multiple file types
+- Potential hidden content
+- Unusual compression ratio
+
+WARNING: This archive may contain:
+- Executable files
+- Scripts
+- Hidden data
+- Suspicious content
+
+RISK LEVEL: MEDIUM
+- Requires careful analysis
+- Check all extracted files
+- Monitor system behavior
+
+END OF SUSPICIOUS ARCHIVE

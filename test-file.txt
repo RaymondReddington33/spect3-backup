@@ -1,0 +1,30 @@
+Este es un archivo de prueba para verificar el análisis de metadatos.
+
+Información del archivo:
+- Nombre: test-file.txt
+- Tipo: Texto plano
+- Propósito: Prueba del sistema Spect3
+
+Contenido de prueba:
+- Línea 1: Información básica
+- Línea 2: Datos de prueba
+- Línea 3: Verificación del sistema
+
+URLs de prueba:
+- https://example.com
+- https://test.org
+
+Emails de prueba:
+- test@example.com
+- admin@test.org
+
+IPs de prueba:
+- 192.168.1.1
+- 10.0.0.1
+
+Puertos de prueba:
+- 80
+- 443
+- 8080
+
+Este archivo contiene información de prueba para verificar que el análisis de metadatos funciona correctamente en el sistema Spect3. 

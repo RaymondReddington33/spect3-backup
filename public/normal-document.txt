@@ -1,0 +1,19 @@
+NORMAL DOCUMENT
+
+This is a standard text document with:
+- Regular content
+- No suspicious patterns
+- Standard formatting
+- Normal file structure
+
+CONTENT:
+Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
+Ut enim ad minim veniam, quis nostrud exercitation ullamco.
+
+RISK LEVEL: LOW
+- No threats detected
+- Safe to open
+- Standard document
+
+END OF NORMAL DOCUMENT

@@ -1,0 +1,39 @@
+MALICIOUS DEMO FILE - HIGH RISK INDICATORS
+
+=== SUSPICIOUS PATTERNS ===
+- Encrypted content detected
+- Suspicious file headers
+- Potential malware signatures
+- Unusual file structure
+- Hidden data streams
+- Compressed malicious payload
+
+=== SECURITY FLAGS ===
+- File appears to be encrypted
+- Contains suspicious patterns
+- Multiple warning indicators
+- High risk assessment
+- Requires immediate attention
+
+=== RISK ASSESSMENT ===
+RISK LEVEL: CRITICAL
+- Multiple threat indicators
+- Encrypted content
+- Suspicious patterns
+- High probability of malware
+- Immediate quarantine recommended
+
+=== WARNINGS ===
+1. File contains encrypted sections
+2. Suspicious file headers detected
+3. Multiple malware signatures found
+4. Unusual compression algorithm
+5. Hidden data streams present
+
+=== ERRORS ===
+1. Cannot fully analyze encrypted content
+2. File structure corrupted
+3. Multiple integrity violations
+4. Security scan incomplete due to encryption
+
+END OF MALICIOUS DEMO FILE
